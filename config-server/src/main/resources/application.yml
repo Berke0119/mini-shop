@@ -1,0 +1,19 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/Berke0119/minishop-config-repo.git
+          default-label: main
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
